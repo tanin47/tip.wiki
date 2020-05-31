@@ -25,7 +25,7 @@ Here are some use cases:
 
 ### Troubleshooting
 
-__The shortcut doesn't work__
+:exclamation: __The shortcut doesn't work__
 
 If your shortcut doesn't include the Command key, you will need to activate it manually by:
 
