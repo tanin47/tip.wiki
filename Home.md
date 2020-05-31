@@ -13,3 +13,11 @@ My setup is:
 I use [Noo.app](https://gumroad.com/l/TQQLK) to configure my mouse and trackpad. Any other app would also work equally well.  (Disclaimer: I built Noo.app)
 
 ![Noo.app](https://s3.amazonaws.com/gumroad/files/2296170431198/514c4461014440c98dec0599ee326d04/original/Screen%20Shot%202020-05-23%20at%206.45.25%20PM.png)
+
+### Use cases
+
+If you find yourself perform workflows that involves a lot of key presses and mouse movement, Tip might be able to help replace those workflows.
+
+Here are some use cases:
+
+TBD
