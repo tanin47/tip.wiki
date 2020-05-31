@@ -18,4 +18,4 @@ If you find yourself perform workflows that involves a lot of key presses and mo
 
 Here are some use cases:
 
-* [Converting a number of milliseconds from epoch to a human-readable time](https://github.com/tanin47/tip/wiki/Converting-milliseconds-or-seconds-from-epoch-to-a-human-readable-time)
+* [Converting a number of seconds from epoch to a human-readable time](https://github.com/tanin47/tip/wiki/Converting-milliseconds-or-seconds-from-epoch-to-a-human-readable-time)
