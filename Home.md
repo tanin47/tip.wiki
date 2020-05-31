@@ -8,7 +8,7 @@ We activate Tip hundreds of times a day; we should make it convenient.
 
 My setup is:
 
-* Configure `Cmd + F3` as the Tip's shortcut by visiting System Preferences > Keyboard > Shortcuts > Services and set the shortcut for "Tip: open tips"
+* Configure `Cmd + F3` as the Tip's shortcut by visiting `System Preferences > Keyboard > Shortcuts > Services` and set the shortcut for `Tip: open tips`
 * Configure an extra mouse button to emit `Cmd + F3`
 * Configure the 3-finger touch on the track pad to emit `Cmd + F3`
 
