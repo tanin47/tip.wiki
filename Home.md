@@ -27,7 +27,7 @@ Here are some use cases:
 
 :exclamation: __The shortcut doesn't work__
 
-If your shortcut doesn't include the Command key, you will need to activate it manually by:
+If [your shortcut doesn't include the Command key](https://apple.stackexchange.com/questions/260683/keyboard-shortcut-for-service-only-works-after-i-manually-run-the-service), you will need to activate it manually by:
 
 1. Selecting a text
 2. Clicking on the application menu > Services > "Tip: open tips"
