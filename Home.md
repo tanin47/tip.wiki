@@ -2,11 +2,13 @@ Welcome to the wiki page of Universal Tip where we share tips and tricks to make
 
 ### The first thing!
 
-Configuring your mouse and trackpad to emit the Tip's shortcut is the first thing you should do. We activate Tip hundreds of times a day; we should make it convenient.
+Configuring your mouse and trackpad to emit the Tip's shortcut is the first thing you should do. 
+
+We activate Tip hundreds of times a day; we should make it convenient.
 
 My setup is:
 
-* Configure `Cmd + F3` as the Tip's shortcut
+* Configure `Cmd + F3` as the Tip's shortcut by visiting System Preferences > Keyboard > Shortcuts > Services and set the shortcut for "Tip: open tips"
 * Configure an extra mouse button to emit `Cmd + F3`
 * Configure the 3-finger touch on the track pad to emit `Cmd + F3`
 
@@ -19,3 +21,13 @@ If you find yourself perform workflows that involves a lot of key presses and mo
 Here are some use cases:
 
 * [Converting a number of seconds from epoch to a human-readable time](https://github.com/tanin47/tip/wiki/Converting-milliseconds-or-seconds-from-epoch-to-a-human-readable-time)
+
+
+### Troubleshooting
+
+__The shortcut doesn't work__
+
+If your shortcut doesn't include the Command key, you will need to activate it manually by:
+
+1. Selecting a text
+2. Clicking on the application menu > Services > "Tip: open tips"
