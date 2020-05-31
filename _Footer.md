@@ -1,1 +1,1 @@
-_Built with :hearts: in Seattle during this unprecedented time_
+_Built with love in Seattle during this unprecedented time. Hope everyone stay safe, healthy, and productive_
