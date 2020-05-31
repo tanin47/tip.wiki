@@ -1,1 +1,1 @@
-_Built with love in Seattle and Bangkok during this unprecedented time. Hope everyone stay safe, healthy, and productive_
+_Tip is made with love in Seattle and Bangkok during this unprecedented time. I hope everyone stay safe, healthy, and productive_
