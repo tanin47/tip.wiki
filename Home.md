@@ -21,6 +21,9 @@ If you find yourself perform workflows that involves a lot of key presses and mo
 Here are some use cases:
 
 * [Converting a number of seconds from epoch to a human-readable time](https://github.com/tanin47/tip/wiki/Converting-milliseconds-or-seconds-from-epoch-to-a-human-readable-time)
+* Opening Google on the selected text -- Works with any code search system as well
+* Opening the file path in IntelliJ -- Great when you are looking at an error stacktrace
+* Sending the selected text to your note
 
 
 ### Troubleshooting
