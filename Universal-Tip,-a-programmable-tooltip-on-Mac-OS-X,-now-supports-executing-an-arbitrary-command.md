@@ -1,4 +1,4 @@
-Since we released version 1.0, we've been getting a lot of feedback and ideas.
+Since we released version 1.0, we've been getting a lot of feedback and ideas. 
 
 [One HN comment](https://news.ycombinator.com/item?id=22921695) that struck me is that there seem to be some complex use cases that others can utilize Tip. A few days later, another user opened [the issue asking about executing an arbitrary command](https://github.com/tanin47/tip/issues/33). This is such a great idea.
 
