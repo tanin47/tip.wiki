@@ -19,9 +19,9 @@ end
 
 When the item, `Send to my note file`, is selected by the user (i.e. you), Tip invokes the provider script against with `./provider.script --execute send_note the-selected-text`, which is the value of `args`.
 
-Supporting `execute` is interesting and powerful. You can code the provider script to do anything you can imagine since the provider is run in the user space using [NSUserUnixTask](https://developer.apple.com/documentation/foundation/nsuserunixtask?language=objc).
+Supporting `execute` is interesting and powerful. You can code the provider script to do anything you can imagine since the provider runs is user space using [NSUserUnixTask](https://developer.apple.com/documentation/foundation/nsuserunixtask?language=objc).
 
-You might notice `puts []` above. This means that Tip will close after it executes the command. However, if we print tip items there, a new tooltip will show up. You can code a flow of tooltips by utilizing the `execute` tip item.
+You might notice `puts []` above. This means that Tip will close after it executes the command. However, if we print tip items there, a new tooltip will show up. This means you can code a flow of tooltips by utilizing the `execute` tip item.
 
 In the next version, I'm planning to [allow user input on the tooltip](https://github.com/tanin47/tip/issues/57). I already have one use case in mind, which is to calculate percentage on the selected number.
 
