@@ -29,4 +29,4 @@ My hope is Tip will replace some of our workflows and reduce our hand movement, 
 
 Happy Tipping!
 
-Protip: You can map an extra mouse button and a trackpad gesture to emit your Tip's shortcut. This will greatly reduce friction of using Tip. I use [Noo.app](https://gumroad.com/l/TQQLK) (Disclaimer: I built it). Any other app would work equally well.
+Protip: You can map an extra mouse button and a trackpad gesture to emit your Tip's shortcut. This will greatly the reduce friction of using Tip. I use [Noo.app](https://gumroad.com/l/TQQLK) (Disclaimer: I built it). Any other app would work equally well.
